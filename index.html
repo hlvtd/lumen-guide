@@ -53,6 +53,7 @@
   <a class="sub" href="#glass">유리 · 자동문</a>
   <a class="sub" href="#checkin">체크인 카운터</a>
   <a class="sub" href="#security">보안검색대</a>
+  <a class="sub" href="#tsa">TSA 간판 · 직원 도구</a>
   <h4>보안</h4>
   <a href="#secdoor">보안문과 출입증</a>
   <a class="sub" href="#sec-idea">한눈에 보기</a>
@@ -90,7 +91,7 @@
   <div class="hero">
     <h1>Lumen 사용 설명서</h1>
     <p>도시를 밝히는 빛 애드온. 전광판과 조명부터 공항 세트, 출입증으로 여는 보안문까지 — 처음 써도 바로 따라 할 수 있게 정리했어요.</p>
-    <div class="pills"><span class="pill">버전 1.42.0</span><span class="pill">마인크래프트 베드락 1.21.100 이상</span><span class="pill">실험 기능 필요 없음</span></div>
+    <div class="pills"><span class="pill">버전 1.43.0</span><span class="pill">마인크래프트 베드락 1.21.100 이상</span><span class="pill">실험 기능 필요 없음</span></div>
   </div>
   <div class="quick">
     <a href="#install"><span class="em">📦</span><b>설치하기</b><span>파일 하나 열면 끝</span></a>
@@ -107,11 +108,11 @@
     <div class="topic" id="install" data-keys="설치 다운로드 팩 켜기 mcaddon 업데이트 새버전">
       <h3>설치하기</h3>
       <ol class="steps">
-        <li><b>파일 열기</b><code>Lumen_v1.42.0.mcaddon</code> 파일을 아이패드·아이폰의 <b>파일 앱</b>에서 탭하세요. 마인크래프트가 열리면서 자동으로 가져와요.</li>
+        <li><b>파일 열기</b><code>Lumen_v1.43.0.mcaddon</code> 파일을 아이패드·아이폰의 <b>파일 앱</b>에서 탭하세요. 마인크래프트가 열리면서 자동으로 가져와요.</li>
         <li><b>월드에 켜기</b>월드 옆 연필(편집) → <b>리소스 팩</b>과 <b>행동 팩</b>에서 각각 <b>Lumen</b>을 켜세요. 둘 다 켜야 해요.</li>
         <li><b>끝!</b>월드에 들어가면 크리에이티브 인벤토리의 <b>건축</b> 탭에 Lumen 블록이 묶음으로 생겨요.</li>
       </ol>
-      <div class="note info"><b>새 버전으로 바꿀 때</b>새 파일을 같은 방법으로 열면 돼요. 팩 이름에 버전(예: Lumen v1.42.0)이 보이니 바뀌었는지 확인할 수 있어요.</div>
+      <div class="note info"><b>새 버전으로 바꿀 때</b>새 파일을 같은 방법으로 열면 돼요. 팩 이름에 버전(예: Lumen v1.43.0)이 보이니 바뀌었는지 확인할 수 있어요.</div>
       <div class="note tip"><b>실험 기능은 켜지 않아도 돼요</b>Lumen은 정식 기능만 써요. 다른 애드온과 같이 켜 둬도 괜찮아요.</div>
     </div>
 
@@ -122,10 +123,10 @@
         <tr><th>묶음 이름</th><th>들어 있는 것</th></tr>
         <tr><td>화면 · …</td><td>LED 전광판, 스마트 TV, 시계, 세계 시계, 하늘 패널, 출발·도착 보드, 탑승구 전광판 / 체크인 화면</td></tr>
         <tr><td>조명 · …</td><td>실내등(라인조명, 원형 조명, 라이트 패널) / 활주로와 유도로 / 항공 장애등 / 미디어 파사드</td></tr>
-        <tr><td>간판 · …</td><td>실내 안내 표지판 / 건물 외부 간판 / 픽토그램 / 비상구 / 글자(색마다 하나씩 16색)</td></tr>
+        <tr><td>간판 · …</td><td>실내 안내 표지판 / 미국 TSA 보안검색 / 건물 외부 간판 / 픽토그램 / 비상구 / 글자(색마다 하나씩 16색)</td></tr>
         <tr><td>문 · …</td><td>유리와 자동문 / 보안문, 출입증, 보호·안내 도구</td></tr>
         <tr><td>여권 · …</td><td>발급 컴퓨터, 통합 관리 기기, 여권 확인 게이트, 탁상 판독기</td></tr>
-        <tr><td>공항 · …</td><td>체크인 카운터 / 보안검색대</td></tr>
+        <tr><td>공항 · …</td><td>체크인 카운터 / 보안검색대 / TSA 안내판과 검색 장비 / TSA 직원 도구</td></tr>
       </table></div>
     </div>
 
@@ -365,19 +366,39 @@
       <h3>보안검색대</h3>
       <div class="grid2">
         <figure class="shot"><img src="assets/img/secline.png" width="504" height="394" alt="롤러 테이블, X-ray 검색기, 트레이 롤러 테이블, 모니터 데스크" loading="lazy"><figcaption>롤러 → X-ray → 트레이 롤러 → 모니터 데스크</figcaption></figure>
-        <figure class="shot"><img src="assets/img/scanners.png" width="329" height="422" alt="문형 금속탐지기와 전신 스캐너" loading="lazy"><figcaption>금속탐지기 · 전신 스캐너 (2칸 높이)</figcaption></figure>
+        <figure class="shot"><img src="assets/img/scanners.png" width="645" height="768" alt="문형 금속탐지기와 전신 스캐너" loading="lazy"><figcaption>금속탐지기 · 전신 스캐너 (3칸 높이)</figcaption></figure>
       </div>
       <div class="tbl"><table>
         <tr><th>블록</th><th>쓰는 법</th></tr>
-        <tr><td>문형 금속탐지기</td><td>아래칸만 놓으면 위칸이 자동으로 서요(2칸). <b>지나가면</b> 초록(통과)이나 빨강(경보) 불과 소리가 나요.</td></tr>
-        <tr><td>전신 스캐너</td><td>2칸 자동 설치. 안에 들어가 <b>2초 동안 가만히</b> 서 있으면 스캔 → 결과가 나와요. 대기는 파랑, 스캔 중은 호박색.</td></tr>
+        <tr><td>문형 금속탐지기</td><td>하나만 놓으면 3칸 높이로 서요. <b>지나가면</b> 초록(통과)이나 빨강(경보) 불과 소리가 나요.</td></tr>
+        <tr><td>전신 스캐너</td><td>3칸 높이로 서요. 안에 들어가 <b>2초 동안 가만히</b> 서 있으면 스캔 → 결과가 나와요. 대기는 파랑, 스캔 중은 호박색.</td></tr>
         <tr><td>X-ray 수하물 검색기</td><td>터널 안 벨트가 흐르고 납 커튼이 달려 있어요. 롤러 테이블과 이어 놓으세요.</td></tr>
         <tr><td>X-ray 모니터 데스크</td><td>가방 X-ray 그림이 4초마다 바뀌어요.</td></tr>
         <tr><td>롤러 테이블 · 트레이 롤러 테이블</td><td>컨베이어 양쪽에 이어 놓아요. 트레이가 쌓인 것도 있어요.</td></tr>
-        <tr><td>출국장 자동 게이트</td><td>게이트 앞뒤로 다가가면 플랩이 열리고 표시등이 빨강 → 초록. 옆 레인 게이트는 같이 열리지 않아요.</td></tr>
+        <tr><td>출국장 자동 게이트</td><td>3칸 높이. 앞뒤로 다가가면 유리문이 열리고, <b>다 열려서 초록 불과 “통과하세요”가 나와야</b> 지나갈 수 있어요. 옆 레인 게이트는 같이 열리지 않아요.</td></tr>
       </table></div>
-      <figure class="shot"><img src="assets/img/gates.png" width="311" height="265" alt="출국장 자동 게이트 닫힘과 열림" loading="lazy"><figcaption>출국장 자동 게이트 (닫힘 / 열림)</figcaption></figure>
-      <div class="note tip"><b>2칸짜리는 위를 비워 두세요</b>금속탐지기·전신 스캐너는 위 칸이 막혀 있으면 “위 칸이 막혀 있어서 윗부분을 놓지 못했어요”라고 알려 줘요. 한쪽을 부수면 위·아래가 같이 사라져요.</div>
+      <figure class="shot"><img src="assets/img/gates.png" width="352" height="575" alt="출국장 자동 게이트 닫힘과 열림" loading="lazy"><figcaption>출국장 자동 게이트 (닫힘 / 열림)</figcaption></figure>
+      <div class="note tip"><b>위쪽 두 칸을 비워 두세요</b>금속탐지기·전신 스캐너는 천장이 낮으면 2칸 높이로 서고, 게이트는 3칸이 다 비어야 해요. 1.42.0까지 놓은 것은 위가 비어 있으면 가까이 있을 때 저절로 3칸이 돼요. 위에 간판이나 천장이 붙어 있으면 그대로 있어요. 한 칸을 부수면 전부 같이 사라져요.</div>
+    </div>
+
+    <div class="topic" id="tsa" data-keys="TSA 미국 공항 프리체크 precheck 간판 안내판 막대 토템 확인대 도구 금속 탐지봉 장갑 폭발물 검사지 확인등 배지 무전기 바구니">
+      <h3>미국 공항(TSA) 간판과 직원 도구</h3>
+      <div class="tbl"><table>
+        <tr><th>건축 탭 묶음</th><th>들어 있는 것</th></tr>
+        <tr><td>간판 · 미국 TSA 보안검색</td><td>PreCheck(흰색·파랑·왼쪽·오른쪽 화살표), 보안검색대, 일반 보안검색, 승무원 전용, 여권·탑승권 준비, 액체류 3-1-1, 반입 금지 물품 등 14가지. 전광판처럼 벽에 직사각형으로 붙이면 한 장으로 커지고 빛나요.</td></tr>
+        <tr><td>공항 · TSA 안내판과 검색 장비</td><td>세움 안내판 4가지, 큰 안내판 2가지, 막대 안내판, 여권 확인대, 폭발물 흔적 탐지기, 검색 바구니 더미. 빛나지 않는 일반 블록이고 놓는 사람 쪽을 봐요.</td></tr>
+        <tr><td>공항 · TSA 직원 도구</td><td>아래 여섯 가지</td></tr>
+      </table></div>
+      <div class="tbl"><table>
+        <tr><th>도구</th><th>사용하면</th></tr>
+        <tr><td>휴대용 금속 탐지봉</td><td>가방과 입은 갑옷에 철·금·구리·네더라이트가 있는지 알려 줘요.</td></tr>
+        <tr><td>검색 장갑</td><td>칼·활·불붙이는 물건·폭발물·액체류가 있는지 알려 줘요.</td></tr>
+        <tr><td>폭발물 흔적 검사지</td><td>2초 분석한 뒤 화약·TNT·폭죽이 있는지 알려 줘요.</td></tr>
+        <tr><td>여권 확인등</td><td>상대가 손에 든 여권이 유효한지, 본인 것인지 알려 줘요.</td></tr>
+        <tr><td>TSA 직원 배지</td><td>8칸 안에 있는 사람에게 배지를 보여 줘요.</td></tr>
+        <tr><td>무전기</td><td>무전기를 가진 사람 모두의 채팅창에 말을 보내요. 정해진 말을 고르거나 직접 적어요.</td></tr>
+      </table></div>
+      <div class="note tip"><b>검사는 알려 주기만 해요</b>앞 4칸 안에 있는 사람을 검사하고, 아무도 없으면 나를 검사해요. 물건을 빼앗거나 바꾸지 않아요.</div>
     </div>
   </section>
 
@@ -709,7 +730,7 @@
         <tr><td>빈칸 없는 직사각형이 되면 켜져요 (7/8칸)</td><td>판이 직사각형이 아니에요. 빈 칸을 채우세요.</td></tr>
         <tr><td>…이 너무 커요 (한 변 최대 64칸)</td><td>한 변을 64칸 이하로 줄이세요.</td></tr>
         <tr><td>보안문은 3칸 높이가 필요해요</td><td>문 자리 위 두 칸을 비우고 다시 놓으세요.</td></tr>
-        <tr><td>위 칸이 막혀 있어서 윗부분을 놓지 못했어요</td><td>금속탐지기·전신 스캐너 위 칸을 비우세요.</td></tr>
+        <tr><td>위 칸이 막혀 있어서 윗부분을 놓지 못했어요</td><td>금속탐지기·전신 스캐너·출국장 자동 게이트 위 두 칸을 비우세요.</td></tr>
         <tr><td>등록 안 된 보안문이에요</td><td>마스터키를 손에 들고 문을 터치해 등록하세요.</td></tr>
         <tr><td>출입 거부 · «기관» 출입증이 필요해요</td><td>이 문 기관의 출입증이 없어요.</td></tr>
         <tr><td>출입 거부 · 정지되었거나 재발급되어 무효가 된 카드예요</td><td>옛 카드예요. 관리자에게 재발급을 받으세요.</td></tr>
@@ -736,7 +757,7 @@
   </section>
 
   <footer>
-    Lumen 사용 설명서 · 버전 1.42.0 기준 · 그림은 게임 텍스처로 그린 미리보기라 실제 게임 화면(빛·그림자)과 조금 달라요.
+    Lumen 사용 설명서 · 버전 1.43.0 기준 · 그림은 게임 텍스처로 그린 미리보기라 실제 게임 화면(빛·그림자)과 조금 달라요.
   </footer>
 </main>
 </div>
