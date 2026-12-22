@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lumen Air 사용 설명서</title>
+<meta name="description" content="마인크래프트 베드락 애드온 Lumen Air 사용 설명서. 여객기 세우기, 치우기, 자리 크기">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1430">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1430'/%3E%3Cpath d='M16 6l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' fill='%23ffd200'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="menu-btn" aria-label="목차 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="#top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0b1430"/><path d="M16 6l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffd200"/></svg>
+    Lumen Air <small>사용 설명서</small>
+  </a>
+  <div class="search" role="search">
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="검색" autocomplete="off" aria-label="설명서 검색">
+    <kbd>/</kbd>
+    <div id="results" class="results" role="listbox"></div>
+  </div>
+</header>
+<div class="scrim"></div>
+
+<div class="layout">
+<nav class="side" aria-label="목차">
+  <h4>처음</h4>
+  <a href="#start">시작하기</a>
+  <a class="sub" href="#install">설치하기</a>
+  <a class="sub" href="#items">아이템 찾기</a>
+  <h4>비행기</h4>
+  <a href="#plane">비행기 세우기</a>
+  <a class="sub" href="#size">크기</a>
+  <a class="sub" href="#place">놓기</a>
+  <a class="sub" href="#row">나란히 세우기</a>
+  <a class="sub" href="#lights">밤 조명</a>
+  <a class="sub" href="#remove">치우기</a>
+  <h4>도움말</h4>
+  <a href="#help">문제 해결</a>
+  <a class="sub" href="#messages">안내 문구 뜻</a>
+  <a class="sub" href="#faq">자주 묻는 질문</a>
+  <h4>다른 설명서</h4>
+  <a href="../">Lumen 사용 설명서</a>
+</nav>
+
+<main id="top">
+  <div class="hero" style="background:#12305f">
+    <h1>Lumen Air 사용 설명서</h1>
+    <p>공항 주기장에 여객기를 통째로 세우는 애드온이에요. 바닥을 한 번 누르면 비행기 한 대가 서요.</p>
+    <div class="pills"><span class="pill">버전 0.1.0</span><span class="pill">마인크래프트 베드락 1.21.90 이상</span><span class="pill">실험 기능 필요 없음</span></div>
+  </div>
+
+  <section class="ch" id="start" data-chapter="시작하기">
+    <div class="topic" id="start-top"><h2><span class="num">1</span>시작하기</h2>
+    <p class="lead">Lumen과는 따로 된 애드온이에요. 이것만 켜도 되고 Lumen과 같이 켜도 돼요.</p></div>
+
+    <div class="topic" id="install" data-keys="설치 다운로드 팩 켜기 mcaddon 업데이트 새버전">
+      <h3>설치하기</h3>
+      <ol class="steps">
+        <li><b>파일 열기</b>이름이 <code>LumenAir_v</code>로 시작하는 <code>.mcaddon</code> 파일을 <b>파일 앱</b>에서 탭하세요. 마인크래프트가 열리면서 가져와요.</li>
+        <li><b>월드에 켜기</b>월드 편집 → <b>리소스 팩</b>과 <b>행동 팩</b>에서 각각 <b>Lumen Air</b>를 켜세요. 둘 다 켜야 해요.</li>
+      </ol>
+    </div>
+
+    <div class="topic" id="items" data-keys="인벤토리 탭 묶음 여객기 항공사 도장 협동체 아이템">
+      <h3>아이템 찾기</h3>
+      <p>크리에이티브 인벤토리 → <b>건축</b> 탭 → <b>“여객기 · Aircraft”</b> 묶음에 있어요.</p>
+      <div class="tbl"><table>
+        <tr><th>아이템</th><th>쓰임</th></tr>
+        <tr><td>(항공사 이름) 협동체</td><td>그 항공사 도장의 여객기를 세워요. 항공사마다 아이템이 따로 있어요.</td></tr>
+        <tr><td>비행기 치우기</td><td>세워 둔 비행기를 없애요.</td></tr>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="ch" id="plane" data-chapter="비행기 세우기">
+    <div class="topic" id="plane-top"><h2><span class="num">2</span>비행기 세우기</h2>
+    <p class="lead">비행기가 크니 자리부터 넉넉히 비우세요. 처음에는 넓은 빈 땅에 한 대만 놓아 보는 게 좋아요.</p></div>
+
+    <div class="topic" id="size" data-keys="크기 치수 길이 날개폭 높이 문 높이 탑승교 칸">
+      <h3>크기</h3>
+      <figure class="shot"><img src="../assets/img/air_size.svg" width="760" height="300" alt="비행기 옆모습. 길이 58칸, 높이 15칸, 문 바닥 높이 4칸"><figcaption>실물의 1.3배 크기예요</figcaption></figure>
+      <div class="tbl"><table>
+        <tr><th>잰 곳</th><th>크기</th></tr>
+        <tr><td>길이 (기수 끝 → 꼬리 끝)</td><td>58칸</td></tr>
+        <tr><td>날개폭</td><td>47칸</td></tr>
+        <tr><td>높이 (땅 → 꼬리날개 끝)</td><td>15칸</td></tr>
+        <tr><td>문 바닥 높이</td><td>땅에서 4칸. 탑승교 바닥을 이 높이에 맞추세요</td></tr>
+        <tr><td>앞문 자리</td><td>기수 끝 칸을 1번째로 세면 8번째 칸</td></tr>
+        <tr><td>뒷문 자리</td><td>기수 끝 칸을 1번째로 세면 47번째 칸</td></tr>
+      </table></div>
+    </div>
+
+    <div class="topic" id="place" data-keys="놓기 설치 방향 기수 꼬리 터미널 주기장 정지선">
+      <h3>놓기</h3>
+      <figure class="shot"><img src="../assets/img/air_place.svg" width="660" height="640" alt="터미널을 등지고 바닥을 누르면 누른 칸이 기수 끝이 되고 꼬리는 내가 보는 쪽으로 뻗어요" loading="lazy"></figure>
+      <ol class="steps">
+        <li><b>터미널을 등지고 서기</b>기수가 올 자리 앞에 서서 활주로 쪽을 보세요.</li>
+        <li><b>바닥의 윗면 누르기</b>비행기 아이템을 들고 누르면, 누른 칸이 <b>기수 끝</b>이 돼요. 기수는 나를 보고 꼬리는 내가 보는 쪽으로 뻗어요.</li>
+      </ol>
+      <ul>
+        <li>동서남북 네 방향으로 놓을 수 있어요.</li>
+        <li>동체, 날개, 꼬리, 엔진, 바퀴가 실제로 지나는 칸만 비어 있으면 돼요. 날개 밑에는 차나 짐을 두어도 괜찮아요.</li>
+        <li>바퀴 밑에는 바닥이 있어야 해요.</li>
+        <li>자리가 안 맞으면 놓이지 않고, 채팅창에 이유와 좌표가 나와요. 이때 이미 지은 건물은 바뀌지 않아요.</li>
+      </ul>
+    </div>
+
+    <div class="topic" id="row" data-keys="나란히 간격 여러 대 줄 주기장">
+      <h3>나란히 세우기</h3>
+      <figure class="shot"><img src="../assets/img/air_row.svg" width="520" height="344" alt="나란히 세운 두 비행기. 가운데 사이가 47칸 이상" loading="lazy"></figure>
+      <p>같은 방향으로 나란히 세우려면 기수 끝끼리 <b>47칸 이상</b> 떨어뜨리세요. 47칸이면 날개 끝이 거의 맞닿으니 50칸 이상을 권해요.</p>
+    </div>
+
+    <div class="topic" id="lights" data-keys="밤 조명 항법등 충돌방지등 깜박 빨강 초록 비">
+      <h3>밤 조명</h3>
+      <p>밤이 되거나 비가 오면 저절로 켜져요. 따로 켤 필요가 없어요.</p>
+      <ul>
+        <li>왼쪽 날개 끝은 빨강, 오른쪽 날개 끝은 초록, 꼬리는 흰색이에요.</li>
+        <li>빨간 충돌방지등은 깜박여요.</li>
+      </ul>
+    </div>
+
+    <div class="topic" id="remove" data-keys="치우기 없애기 삭제 철거 지우기">
+      <h3>치우기</h3>
+      <ol class="steps">
+        <li><b>가까이 가기</b>없앨 비행기에서 10칸 안으로 가세요.</li>
+        <li><b>비행기 치우기 사용</b>아이템을 들고 아무 데나 누르면 가장 가까운 비행기가 나와요.</li>
+        <li><b>확인</b>항공사와 위치를 보고 <b>치우기</b>를 누르세요.</li>
+      </ol>
+      <p>때려서는 없어지지 않아요. 치운 비행기는 되돌릴 수 없지만 같은 자리에 다시 놓으면 돼요.</p>
+    </div>
+  </section>
+
+  <section class="ch" id="help" data-chapter="문제 해결">
+    <div class="topic" id="help-top"><h2><span class="num">3</span>문제 해결</h2>
+    <p class="lead">놓이지 않을 때는 채팅창에 나온 이유를 보세요.</p></div>
+
+    <div class="topic" id="messages" data-keys="안내 문구 메시지 오류 뜻 채팅">
+      <h3>안내 문구 뜻</h3>
+      <div class="tbl"><table>
+        <tr><th>문구</th><th>해결</th></tr>
+        <tr><td>날개 자리가 막혀 있습니다. (좌표)에 … 블록이 있습니다</td><td>그 좌표의 블록을 치우거나 비행기를 옮겨 놓으세요. 동체·꼬리·엔진·바퀴도 같아요.</td></tr>
+        <tr><td>바퀴를 받칠 바닥이 없습니다</td><td>나온 좌표에 블록을 채우세요. 물과 용암 위에도 놓을 수 없어요.</td></tr>
+        <tr><td>이미 세워 둔 …와 겹칩니다</td><td>옆 비행기와 더 떨어뜨려 놓으세요.</td></tr>
+        <tr><td>아직 불러오지 않은 구역입니다</td><td>자리 가운데 쪽으로 다가가서 놓거나, 월드 설정에서 시뮬레이션 거리를 늘리세요.</td></tr>
+        <tr><td>꼬리날개가 월드 높이 한계를 넘습니다</td><td>더 낮은 곳에 놓으세요. 땅 위로 15칸이 필요해요.</td></tr>
+        <tr><td>바닥의 윗면을 누르십시오</td><td>벽이나 천장이 아니라 바닥을 누르세요.</td></tr>
+        <tr><td>가까이에 비행기가 없습니다</td><td>비행기에서 10칸 안으로 가세요.</td></tr>
+      </table></div>
+    </div>
+
+    <div class="topic faq" id="faq" data-keys="자주 묻는 질문 faq 탈 수 있나요 내부 충돌 이륙 날기">
+      <h3>자주 묻는 질문</h3>
+      <details><summary>안에 들어가거나 탈 수 있나요?</summary><div>아직은 겉모습만 있어요. 내부는 없고 날지도 않아요.</div></details>
+      <details><summary>비행기를 그냥 통과해요</summary><div>지금 버전은 그래요. 사람이나 동물이 부딪히지 않아요.</div></details>
+      <details><summary>아이템이 안 보여요</summary><div>리소스 팩과 행동 팩을 둘 다 켰는지, 마인크래프트가 1.21.90 이상인지 보세요.</div></details>
+      <details><summary>명령어로 지워도 되나요?</summary><div>되도록 <b>비행기 치우기</b>를 쓰세요. 명령어로 지웠다면 그 자리에 다시 놓을 때 남은 기록이 정리돼요.</div></details>
+    </div>
+  </section>
+
+  <footer>
+    Lumen Air 사용 설명서 · 버전 0.1.0 기준 · 그림은 실제 치수로 그렸고, 항공사 도장은 넣지 않았어요.
+  </footer>
+</main>
+</div>
+<button class="totop" aria-label="맨 위로">↑</button>
+<script src="../assets/app.js"></script>
+</body>
+</html>

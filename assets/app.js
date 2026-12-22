@@ -79,7 +79,7 @@
     const words = q.trim().split(/\s+/).flatMap((w) => [w, ALIAS[norm(w)] || ""]);
     box.innerHTML = cur.length
       ? cur.map((it, i) => `<a href="#${it.id}" data-i="${i}" class="${i === sel ? "sel" : ""}"><div class="c">${esc(it.chapter)}</div><div class="t">${mark(it.title, words)}</div><div class="s">${mark(snippet(it.text, norm(q.trim().split(/\s+/)[0])), words)}</div></a>`).join("")
-      : `<div class="none">“${esc(q)}”에 맞는 내용이 없어요. 다른 낱말로 찾아보세요.<br>예: 보안문, 출입증, 인증번호, 전광판, 렉</div>`;
+      : `<div class="none">“${esc(q)}”에 맞는 내용이 없어요. 다른 낱말로 찾아보세요.<br>예: ${/\/air\//.test(location.pathname) ? "놓기, 크기, 간격, 치우기" : "보안문, 출입증, 인증번호, 전광판, 렉"}</div>`;
     box.classList.add("open");
   }
   function go(it) {
